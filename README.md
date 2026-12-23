@@ -1,6 +1,6 @@
 <div align="center">
 ​<!-- HERO BANNER -->
-<img src="./assets/banner.svg" alt="KUSHALWORLDWIDE — Building Intelligent Experiences. Engineering Digital Solutions." width="100%" />
+<img src="https://4kwallpapers.com/images/walls/thumbs_3t/19888.jpg" alt="KUSHALWORLDWIDE — Building Intelligent Experiences. Engineering Digital Solutions." width="100%" />
 ​<br /><br />
 ​<!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://YOUR_PORTFOLIO_DOMAIN.com">
